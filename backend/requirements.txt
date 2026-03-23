@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+mysql-connector-python
+python-jose
+passlib
+pydantic
+google-generativeai
+python-dotenv
+bcrypt
